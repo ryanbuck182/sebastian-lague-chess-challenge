@@ -54,7 +54,7 @@ public class MyBot : IChessBot {
 
             if (!moves.Any()) {
                 if (board.IsInCheck())
-                    return -2147483600 - depth;
+                    return -2147483500 - depth;
                 return 0;
             }
 
