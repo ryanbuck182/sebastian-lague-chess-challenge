@@ -26,7 +26,7 @@ public class MyBot : IChessBot {
     };
 
     // PROBABLY REMOVE THIS METHOD LATER (for token space)
-    private int getPositionScore(int type, Square square) {
+    private int GetPositionScore(int type, Square square) {
         return 4 * (sbyte)(11111111 & PESTO_TABLES[type, 7 - square.Rank] >> (56 - square.File * 8));
     }
 
@@ -93,7 +93,7 @@ public class MyBot : IChessBot {
                 PieceList pieces = board.GetPieceList((PieceType)i, isWhite);
                 foreach (Piece piece in pieces) {
                     if (!piece.IsNull)
-                        score += PIECE_VALUES[i - 1] + getPositionScore(i - 1, new Square(isWhite ? piece.Square.Index : piece.Square.Index ^ 56));
+                        score += PIECE_VALUES[i - 1] + GetPositionScore(i - 1, new Square(isWhite ? piece.Square.Index : piece.Square.Index ^ 56));
                 }
             }
 
