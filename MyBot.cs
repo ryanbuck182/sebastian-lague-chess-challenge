@@ -4,7 +4,6 @@ using System.Linq;
 //TO DO NEXT!!!!!!!!!!!
 //Quiescence Search!!!!
 //Look into transposition table
-//Timer stuff
 //Iterative deepening
 //Implement tapered evaluation & using the endgame pesto table
 public class MyBot : IChessBot {
