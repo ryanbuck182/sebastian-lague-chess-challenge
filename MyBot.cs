@@ -1,8 +1,4 @@
 ﻿using ChessChallenge.API;
-using Microsoft.VisualBasic;
-using System;
-using System.Collections.Generic;
-using System.Collections.Specialized;
 using System.Linq;
 
 //TO DO NEXT!!!!!!!!!!!
